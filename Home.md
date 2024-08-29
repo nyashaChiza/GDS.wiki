@@ -1,7 +1,3 @@
-Here's a draft for your Stock Dispensary Management System's wiki page:
-
----
-
 # Stock Dispensary Management System
 
 ## Overview

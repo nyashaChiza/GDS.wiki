@@ -90,6 +90,4 @@ Contributions to the Stock Dispensary Management System are welcome! Whether you
 
 This project is licensed under the [MIT License](LICENSE).
 
----
 
-You can expand on each section based on your specific project needs. Also, remember to replace the placeholder GitHub repository link with your actual repository URL.
